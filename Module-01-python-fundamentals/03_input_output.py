@@ -1,0 +1,8 @@
+name = input("Enter your name: ")
+print("Welcome to DocLens AI")
+print("Hello", name)
+total_images = input("Enter total images: ")
+print(type(total_images))
+total_images = int(input("Enter total images: "))
+print(total_images)
+print(type(total_images))
